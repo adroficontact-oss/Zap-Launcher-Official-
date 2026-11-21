@@ -432,7 +432,7 @@
     <summary aria-label="Open settings panel">Settings</summary>
     <div class="settings-popover" aria-label="Settings">
       <h2>Settings</h2>
-      <div class="settings-version"><span>Version</span><strong>2.0.0</strong></div>
+      <div class="settings-version"><span>Version</span><strong>2.1.0</strong></div>
       <details class="settings-section">
         <summary>Themes</summary>
         <div class="settings-section-content">
@@ -444,7 +444,7 @@
         <div class="settings-section-content">
           <ol class="settings-update-log">
             <li>
-              <strong>Version 2.0.0</strong>
+              <strong>Version 2.1.0</strong>
               <p>Added custom gradient themes and an in-settings update log. (Added all 14 Papa games.) New store menu shop menu!</p>
             </li>
           </ol>
@@ -662,8 +662,8 @@
         for (const file of files) {
           const relativePath = String(file.webkitRelativePath || "").replace(/\\/g, "/");
           const segments = relativePath.split("/");
-          if (segments.length !== 3 || segments[0].toLocaleLowerCase() !== "games" || !segments[1]) continue;
-          const folderName = segments[1];
+          if (segments[0].toLocaleLowerCase() !== "games") continue;
+          const folderName = segments.length === 3 ? segments[1] : "Games";
           let folder = folders.get(folderName);
           if (!folder) {
             folder = { html: [], images: [] };
@@ -781,10 +781,12 @@
         if (papaGames.some(game => game.launch.toLocaleLowerCase() === decoded.toLocaleLowerCase())) {
           return extension && !decoded.toLowerCase().endsWith(extension) ? "" : path;
         }
-        const segments = decoded.split("/");
-        if (!/^games\//i.test(decoded) || decoded.startsWith("/") || segments.some(segment => !segment || segment === "." || segment === "..")) return "";
+        const segments = decoded.split("/").filter(Boolean);
+        if (segments.some(segment => segment === "." || segment === "..")) return "";
         if (extension && !decoded.toLowerCase().endsWith(extension)) return "";
-        return path;
+        if (/^games\//i.test(decoded)) return path;
+        if (segments.length === 1) return `games/${encodeURIComponent(segments[0])}`;
+        return "";
       }
 
       function normalizeCoverPath(value) {
@@ -1109,7 +1111,7 @@
         const cover = coverInput ? normalizeCoverPath(coverInput) : "";
         const wasEditing = Boolean(editingGameId);
         if (!title || !launch || (coverInput && !cover)) {
-          showToast("Use an HTML game path inside games/ and a local PNG or HTTP(S) URL for the cover.");
+          showToast("Enter an HTML filename or games/ path, and a local PNG or HTTP(S) cover URL.");
           return;
         }
         const genre = String(formData.get("genre") || "").trim() || "Other";

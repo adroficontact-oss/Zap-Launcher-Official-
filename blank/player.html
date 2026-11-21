@@ -34,23 +34,28 @@ async function launchGame() {
         errorBox.style.display = "none";
         player.style.display = "block";
 
-        const response = await fetch(url, { cache: "no-store" });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        try {
+            const response = await fetch(url, { cache: "no-store" });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
-        let html = await response.text();
-        if (!html.trim()) throw new Error("Game file is empty");
+            let html = await response.text();
+            if (!html.trim()) throw new Error("Game file is empty");
 
-        const baseURL = url.substring(0, url.lastIndexOf("/") + 1);
-        if (/<head(?:\s[^>]*)?>/i.test(html)) {
-            html = html.replace(/<head([^>]*)>/i, `<head$1><base href="${baseURL}">`);
-        } else {
-            html = `<base href="${baseURL}">` + html;
+            const baseURL = url.substring(0, url.lastIndexOf("/") + 1);
+            if (/<head(?:\s[^>]*)?>/i.test(html)) {
+                html = html.replace(/<head([^>]*)>/i, `<head$1><base href="${baseURL}">`);
+            } else {
+                html = `<base href="${baseURL}">` + html;
+            }
+
+            const blob = new Blob([html], { type: "text/html" });
+            if (currentURL) URL.revokeObjectURL(currentURL);
+            currentURL = URL.createObjectURL(blob);
+            player.src = currentURL;
+        } catch (fetchError) {
+            console.warn("Blob loading failed; loading CDN page directly", fetchError);
+            player.src = url;
         }
-
-        const blob = new Blob([html], { type: "text/html" });
-        if (currentURL) URL.revokeObjectURL(currentURL);
-        currentURL = URL.createObjectURL(blob);
-        player.src = currentURL;
     } catch (error) {
         player.style.display = "none";
         errorBox.style.display = "block";

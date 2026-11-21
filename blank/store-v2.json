@@ -25,19 +25,19 @@
                       "cover":  "https://cdn.corenexis.com/f/wyRl7Wjh.png",
                       "genre":  "Sports"
                   },
-                {
+                  {
                       "title":  "Drive Mad",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/cldrivemad.html",
                       "cover":  "https://cdn.corenexis.com/f/owJweHVw.webp",
                       "genre":  "Arcade"
                   },
-                 {
+                  {
                       "title":  "Paper.io 3D",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clpaperio3d.html",
                       "cover":  "https://cdn.corenexis.com/f/nVZMAJQG.jpg",
                       "genre":  "Arcade"
                   },
-                {
+                  {
                       "title":  "Paper.io",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clpaperio.html",
                       "cover":  "https://cdn.corenexis.com/f/BmjHsuII.jpg",
@@ -83,12 +83,6 @@
                       "title":  "Mario vs Luigi",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/mariovsluigi.html",
                       "cover":  "https://cdn.corenexis.com/f/hTUKMU4Z.jpg",
-                      "genre":  "Arcade"
-                  },
-                  {
-                      "title":  "Test",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/test_game.html",
-                      "cover":  "https://img.freepik.com/premium-vector/modern-design-icon-test_362714-3282.jpg?w=2000",
                       "genre":  "Arcade"
                   },
                   {
@@ -170,21 +164,9 @@
                       "genre":  "Arcade"
                   },
                   {
-                      "title":  "Cookie Clicker",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/cookie_clicker.html",
-                      "cover":  "https://cdn.corenexis.com/f/i2pswenU.png",
-                      "genre":  "Arcade"
-                  },
-                    {
                       "title":  "Sandtris",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clsandtris.html",
                       "cover":  "https://cdn.corenexis.com/f/IhIYtjpS.webp",
-                      "genre":  "Arcade"
-                  },
-                  {
-                      "title":  "Hole.io",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/holeldotio.html",
-                      "cover":  "https://cdn.corenexis.com/f/0HQhkXgZ.jpg",
                       "genre":  "Arcade"
                   },
                   {
