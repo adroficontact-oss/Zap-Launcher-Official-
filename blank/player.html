@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zap Launcher</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+#player { width: 100%; height: 100%; border: none; display: block; background: #000; }
+#error { display: none; color: white; font-family: Arial, sans-serif; padding: 25px; }
+</style>
+</head>
+<body>
+<iframe id="player" allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-read; clipboard-write" allowfullscreen referrerpolicy="no-referrer"></iframe>
+<div id="error"></div>
+<script>
+const GAME_CDN_BASE_URL = "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/";
+let currentURL = null;
+
+async function launchGame() {
+    const player = document.getElementById("player");
+    const errorBox = document.getElementById("error");
+    const requestedGame = new URLSearchParams(window.location.search).get("game");
+    let url = requestedGame || `${GAME_CDN_BASE_URL}games/Slope.html`;
+
+    try {
+        if (!/^https?:\/\//i.test(url)) {
+            const decodedPath = decodeURIComponent(url).replace(/\\/g, "/");
+            const fileName = decodedPath.split("/").pop();
+            url = `${GAME_CDN_BASE_URL}games/${encodeURIComponent(fileName)}`;
+        }
+
+        errorBox.style.display = "none";
+        player.style.display = "block";
+
+        const response = await fetch(url, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        let html = await response.text();
+        if (!html.trim()) throw new Error("Game file is empty");
+
+        const baseURL = url.substring(0, url.lastIndexOf("/") + 1);
+        if (/<head(?:\s[^>]*)?>/i.test(html)) {
+            html = html.replace(/<head([^>]*)>/i, `<head$1><base href="${baseURL}">`);
+        } else {
+            html = `<base href="${baseURL}">` + html;
+        }
+
+        const blob = new Blob([html], { type: "text/html" });
+        if (currentURL) URL.revokeObjectURL(currentURL);
+        currentURL = URL.createObjectURL(blob);
+        player.src = currentURL;
+    } catch (error) {
+        player.style.display = "none";
+        errorBox.style.display = "block";
+        errorBox.innerHTML = `<h2>Game failed to load</h2><p>${error.message}</p><p>Check the game path and CDN URL.</p><button onclick="launchGame()">Retry</button>`;
+        console.error("Zap Launcher:", error);
+    }
+}
+
+launchGame();
+</script>
+</body>
+</html>

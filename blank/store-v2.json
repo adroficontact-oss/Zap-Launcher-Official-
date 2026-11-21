@@ -1,0 +1,197 @@
+{
+    "schemaVersion":  2,
+    "games":  [
+                  {
+                      "title":  "Test",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/test_game.html",
+                      "cover":  "https://img.freepik.com/premium-vector/modern-design-icon-test_362714-3282.jpg?w=2000",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Wordle Unlimited",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/wordle.html",
+                      "cover":  "https://cdn.corenexis.com/f/DVhhnLV6.avif",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Block Breaker",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/block_breaker.html",
+                      "cover":  "https://cdn.corenexis.com/f/P17WnHS3.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Retro Bowl Cracked",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/RetroBowl-CRACKED-AutoSave1111.html",
+                      "cover":  "https://cdn.corenexis.com/f/wyRl7Wjh.png",
+                      "genre":  "Sports"
+                  },
+                {
+                      "title":  "Drive Mad",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/cldrivemad.html",
+                      "cover":  "https://cdn.corenexis.com/f/owJweHVw.webp",
+                      "genre":  "Arcade"
+                  },
+                 {
+                      "title":  "Paper.io 3D",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clpaperio3d.html",
+                      "cover":  "https://cdn.corenexis.com/f/nVZMAJQG.jpg",
+                      "genre":  "Arcade"
+                  },
+                {
+                      "title":  "Paper.io",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clpaperio.html",
+                      "cover":  "https://cdn.corenexis.com/f/BmjHsuII.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Time Shooter",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/timeshooter3.html",
+                      "cover":  "https://cdn.corenexis.com/f/0hGLgeZL.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Block Eat Block",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/blockeatblock.html",
+                      "cover":  "https://cdn.corenexis.com/f/9OgwW6ZP.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "1v1 Soccer",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/1v1s.html",
+                      "cover":  "https://cdn.corenexis.com/f/wwYQ2y6D.webp",
+                      "genre":  "Sports"
+                  },
+                  {
+                      "title":  "1v1.LOL",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/1v1dotlol.html",
+                      "cover":  "https://cdn.corenexis.com/f/TFFSh5D0.png",
+                      "genre":  "Shooter"
+                  },
+                  {
+                      "title":  "Angry Birds",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/birds.html",
+                      "cover":  "https://cdn.corenexis.com/f/BswTo6lX.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "2048",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/2048.html",
+                      "cover":  "https://cdn.corenexis.com/f/Nfu2VvkX.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Mario vs Luigi",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/mariovsluigi.html",
+                      "cover":  "https://cdn.corenexis.com/f/hTUKMU4Z.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Test",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/test_game.html",
+                      "cover":  "https://img.freepik.com/premium-vector/modern-design-icon-test_362714-3282.jpg?w=2000",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Stick Man Hook",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/SMH.html",
+                      "cover":  "https://cdn.corenexis.com/f/t8qAGqh5.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Candy Crush",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/candy_crush.html",
+                      "cover":  "https://cdn.corenexis.com/f/dx28Ir7P.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Crossy Road",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/Crossy_Road.html",
+                      "cover":  "https://cdn.corenexis.com/f/9gHZ9YF2.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Bubble Shooter",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/Bubbler_Shooter.html",
+                      "cover":  "https://cdn.corenexis.com/f/U08ZcvH2.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Basketball Stars",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/basketball_stars.html",
+                      "cover":  "https://cdn.corenexis.com/f/vWWhP7tp.webp",
+                      "genre":  "Sports"
+                  },
+                  {
+                      "title":  "Drift Boss",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/DB.html",
+                      "cover":  "https://cdn.corenexis.com/f/jx5UUEl6.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Granny",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/granny.html",
+                      "cover":  "https://cdn.corenexis.com/f/0rH6MGVD.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "8 Ball",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/eight_ball.html",
+                      "cover":  "https://cdn.corenexis.com/f/QS0MOGRb.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Monkey Mart",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/monkey-mart.html",
+                      "cover":  "https://cdn.corenexis.com/f/jbT1MGG6.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Slope",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/Slope.html",
+                      "cover":  "https://cdn.corenexis.com/f/GLQy9zUC.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Slow Roads",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/slow-roads.html",
+                      "cover":  "https://cdn.corenexis.com/f/Ad9kWKxT.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Snowball.io",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/snowball-io.html",
+                      "cover":  "https://cdn.corenexis.com/f/shOIJXTZ.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Stack",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/stack.html",
+                      "cover":  "https://cdn.corenexis.com/f/UFF1zV4y.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Cookie Clicker",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/cookie_clicker.html",
+                      "cover":  "https://cdn.corenexis.com/f/i2pswenU.png",
+                      "genre":  "Arcade"
+                  },
+                    {
+                      "title":  "Sandtris",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clsandtris.html",
+                      "cover":  "https://cdn.corenexis.com/f/IhIYtjpS.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Hole.io",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/holeldotio.html",
+                      "cover":  "https://cdn.corenexis.com/f/0HQhkXgZ.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Cut the Rope",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/CTR.html",
+                      "cover":  "https://cdn.corenexis.com/f/oAApVl4U.jpg",
+                      "genre":  "Arcade"
+                  }
+              ]
+}

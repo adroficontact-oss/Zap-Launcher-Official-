@@ -1,0 +1,71 @@
+{
+    "schemaVersion":  1,
+    "games":  [
+                  {
+                      "title":  "Block Breaker",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/block_breaker.html",
+                      "cover":  "https://cdn.corenexis.com/f/P17WnHS3.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Retro Bowl Cracked",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/RetroBowl-CRACKED-AutoSave1111.html",
+                      "cover":  "https://cdn.corenexis.com/f/wyRl7Wjh.png",
+                      "genre":  "Sports"
+                  },
+                  {
+                      "title":  "Time Shooter",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/timeshooter3.html",
+                      "cover":  "https://cdn.corenexis.com/f/0hGLgeZL.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Block Eat Block",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/blockeatblock.html",
+                      "cover":  "https://cdn.corenexis.com/f/9OgwW6ZP.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "1v1 Soccer",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/1v1s.html",
+                      "cover":  "https://cdn.corenexis.com/f/wwYQ2y6D.webp",
+                      "genre":  "Sports"
+                  },
+                  {
+                      "title":  "1v1.LOL",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/1v1dotlol.html",
+                      "cover":  "https://cdn.corenexis.com/f/TFFSh5D0.png",
+                      "genre":  "Shooter"
+                  },
+                  {
+                      "title":  "Angry Birds",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/birds.html",
+                      "cover":  "https://cdn.corenexis.com/f/BswTo6lX.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "2048",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/2048.html",
+                      "cover":  "https://cdn.corenexis.com/f/Nfu2VvkX.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Mario vs Luigi",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/mariovsluigi.html",
+                      "cover":  "https://cdn.corenexis.com/f/hTUKMU4Z.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Cut the Rope",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/CTR.html",
+                      "cover":  "https://cdn.corenexis.com/f/oAApVl4U.jpg",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Test",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/test_game.html",
+                      "cover":  "https://img.freepik.com/premium-vector/modern-design-icon-test_362714-3282.jpg?w=2000",
+                      "genre":  "Arcade"
+                  }
+              ]
+}
