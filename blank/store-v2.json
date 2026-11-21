@@ -19,11 +19,23 @@
                       "cover":  "https://cdn.corenexis.com/f/P17WnHS3.webp",
                       "genre":  "Arcade"
                   },
+                {
+                      "title":  "Stick Man Duels",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clstickmanduel.html",
+                      "cover":  "https://cdn.corenexis.com/f/D1CrQclJ.webp",
+                      "genre":  "Fighter"
+                  },
                   {
                       "title":  "Retro Bowl Cracked",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/RetroBowl-CRACKED-AutoSave1111.html",
                       "cover":  "https://cdn.corenexis.com/f/wyRl7Wjh.png",
                       "genre":  "Sports"
+                  },
+                 {
+                      "title":  "Noob Miner",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clnoobminer.html",
+                      "cover":  "https://cdn.corenexis.com/f/lbajdbhT.webp",
+                      "genre":  "Arcade"
                   },
                   {
                       "title":  "Drive Mad",

@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>Zap Launcher</title>
 <style>
 * { box-sizing: border-box; }
@@ -34,18 +37,25 @@ async function launchGame() {
         errorBox.style.display = "none";
         player.style.display = "block";
 
+        const gameRequestURL = new URL(url);
+        gameRequestURL.searchParams.set("_zapcb", `${Date.now()}-${Math.random().toString(36).slice(2)}`);
+        const fetchURL = gameRequestURL.href;
+        const baseURL = new URL(url);
+        baseURL.search = "";
+        baseURL.hash = "";
+
         try {
-            const response = await fetch(url, { cache: "no-store" });
+            const response = await fetch(fetchURL, { cache: "no-store" });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
             let html = await response.text();
             if (!html.trim()) throw new Error("Game file is empty");
 
-            const baseURL = url.substring(0, url.lastIndexOf("/") + 1);
+            const assetBaseURL = new URL(".", baseURL).href;
             if (/<head(?:\s[^>]*)?>/i.test(html)) {
-                html = html.replace(/<head([^>]*)>/i, `<head$1><base href="${baseURL}">`);
+                html = html.replace(/<head([^>]*)>/i, `<head$1><base href="${assetBaseURL}">`);
             } else {
-                html = `<base href="${baseURL}">` + html;
+                html = `<base href="${assetBaseURL}">` + html;
             }
 
             const blob = new Blob([html], { type: "text/html" });
@@ -54,7 +64,7 @@ async function launchGame() {
             player.src = currentURL;
         } catch (fetchError) {
             console.warn("Blob loading failed; loading CDN page directly", fetchError);
-            player.src = url;
+            player.src = fetchURL;
         }
     } catch (error) {
         player.style.display = "none";
