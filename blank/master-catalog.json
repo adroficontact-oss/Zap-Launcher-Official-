@@ -20,6 +20,18 @@
                       "genre":  "Arcade"
                   },
                   {
+                      "title":  "Bow Master",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clbowmaster.html",
+                      "cover":  "https://cdn.corenexis.com/f/jIxWqrxI.png",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Minecraft Case Simulator",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clminecraftcasesim.html",
+                      "cover":  "https://cdn.corenexis.com/f/uMlbZBBl.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
                       "title":  "Block Eat Block",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/blockeatblock.html",
                       "cover":  "https://cdn.corenexis.com/f/9OgwW6ZP.png",
@@ -53,6 +65,12 @@
                       "title":  "Mario vs Luigi",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/mariovsluigi.html",
                       "cover":  "https://cdn.corenexis.com/f/hTUKMU4Z.jpg",
+                      "genre":  "Arcade"
+                  },
+                 {
+                      "title":  "Block Blast",
+                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/clblockblast.html",
+                      "cover":  "https://cdn.corenexis.com/f/YNTalhPl.jpg",
                       "genre":  "Arcade"
                   },
                   {
