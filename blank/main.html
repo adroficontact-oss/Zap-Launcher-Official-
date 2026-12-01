@@ -45,10 +45,26 @@
     .quick-cover .poster-kicker { display: none; }
     .quick-cover .poster-title { font-size: 7px; line-height: 1; }
     .quick-empty { padding: 0 13px; color: #85858b; font-size: 12px; line-height: 1.5; }
-    .sidebar-bottom { margin-top: auto; padding: 0 10px; color: #8e8e94; }
-    .status-dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: var(--blue); }
+    .profile-menu { position: relative; }
+    .profile-menu > summary { min-height: 48px; padding: 6px; border-radius: 6px; display: flex; align-items: center; gap: 9px; color: #dedee2; list-style: none; cursor: pointer; }
+    .profile-menu > summary::-webkit-details-marker { display: none; }
+    .profile-menu > summary:hover, .profile-menu[open] > summary { background: #202023; }
+    .profile-avatar { width: 34px; height: 34px; flex: 0 0 auto; overflow: hidden; border: 1px solid #ffffff24; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #42358e, #16779c); color: white; font-size: 13px; font-weight: 800; }
+    .profile-avatar-image { width: 100%; height: 100%; object-fit: cover; }
+    .profile-popover { position: absolute; z-index: 30; top: calc(100% + 10px); right: 0; width: min(300px, calc(100vw - var(--sidebar-width) - 24px)); padding: 16px; border: 1px solid #44444a; border-radius: 8px; background: #202023; box-shadow: 0 14px 36px #0009; }
+    .profile-popover h2 { margin: 0 0 14px; font-size: 16px; }
+    .profile-fields { display: grid; gap: 11px; }
+    .profile-field { display: grid; gap: 6px; color: #d0d0d3; font-size: 12px; font-weight: 650; }
+    .profile-field input { width: 100%; height: 36px; border: 1px solid #45454b; border-radius: 4px; padding: 0 9px; color: white; background: #141416; font-size: 12px; font-weight: 400; }
+    .profile-actions { margin-top: 14px; display: grid; gap: 7px; }
+    .profile-action { min-height: 36px; border: 1px solid #48484e; border-radius: 4px; padding: 0 10px; display: flex; align-items: center; justify-content: center; gap: 8px; color: #eee; background: #303034; font-weight: 700; cursor: pointer; }
+    .profile-action:hover { background: #39393e; }
+    .profile-action.primary { border-color: #e6e6e7; color: #111; background: #f0f0f1; }
     .main { min-height: 100vh; margin-left: var(--sidebar-width); padding: 24px 36px 48px 42px; }
-    .topbar { height: 42px; display: flex; align-items: center; gap: 17px; }
+    .topbar { position: relative; z-index: 20; height: 42px; display: flex; align-items: center; gap: 17px; }
+    .topbar-profile { margin-left: auto; }
+    .topbar-profile > summary { width: 40px; min-height: 40px; padding: 1px; border-radius: 50%; justify-content: center; }
+    .topbar-profile .profile-avatar { width: 38px; height: 38px; }
     .back-button, .icon-button { width: 34px; height: 34px; border: 0; border-radius: 5px; display: grid; place-items: center; color: #b7b7bb; background: transparent; cursor: pointer; }
     .back-button:hover, .icon-button:hover { color: white; background: var(--panel-raised); }
     .search-wrap { width: min(390px, 42vw); height: 34px; padding: 0 12px; display: flex; align-items: center; gap: 9px; border: 1px solid #252529; border-radius: 18px; color: #929298; background: #202023; }
@@ -108,19 +124,17 @@
     .empty-state strong { margin-bottom: 8px; color: #eee; font-size: 16px; }
     .empty-state button { margin-top: 16px; border: 0; border-radius: 4px; padding: 9px 14px; color: #111; background: #f2f2f3; font-weight: 700; cursor: pointer; }
     .store-page { margin-top: 23px; }
-    .store-featured { min-height: 340px; position: relative; overflow: hidden; border: 1px solid #303038; border-radius: 10px; background: #17171e; }
+    .store-featured { min-height: 400px; position: relative; overflow: hidden; border: 1px solid #303038; border-radius: 10px; background: #17171e; }
     .store-feature-slide { position: absolute; inset: 0; padding: clamp(24px, 5vw, 56px); display: flex; flex-direction: column; justify-content: flex-end; opacity: 0; visibility: hidden; transition: opacity .45s ease; }
     .store-feature-slide::before { position: absolute; inset: 0; background: var(--feature-bg); content: ""; }
-    .store-feature-slide::after { position: absolute; inset: 0; background: linear-gradient(90deg, #0d0d13eF 0%, #0d0d13a8 42%, transparent 100%); content: ""; }
+    .store-feature-slide::after { position: absolute; inset: 0; background: linear-gradient(90deg, #10100ff2 0%, #10100fc9 36%, #10100f60 64%, transparent 100%), linear-gradient(0deg, #10100f66, transparent 45%); content: ""; }
     .store-feature-slide.active { opacity: 1; visibility: visible; }
+    .store-feature-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
     .store-feature-copy { z-index: 1; max-width: 520px; }
-    .store-feature-kicker { color: #b7eaff; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+    .store-feature-kicker { color: #f3cb70; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
     .store-feature-copy h2 { margin: 12px 0; font-size: clamp(30px, 5vw, 48px); line-height: 1.05; }
     .store-feature-copy p { max-width: 430px; margin: 0; color: #d3d3da; font-size: 15px; line-height: 1.6; }
     .store-feature-action { margin-top: 22px; min-height: 42px; border: 0; border-radius: 5px; padding: 0 18px; color: #111; background: #f5f5f6; font-weight: 750; cursor: pointer; }
-    .store-feature-controls { position: absolute; z-index: 2; right: 22px; bottom: 23px; display: flex; gap: 8px; }
-    .store-feature-dot { width: 10px; height: 10px; border: 0; border-radius: 50%; padding: 0; background: #ffffff75; cursor: pointer; }
-    .store-feature-dot.active { background: white; box-shadow: 0 0 0 3px #ffffff38; }
     .store-heading { margin: 35px 0 18px; display: flex; align-items: end; justify-content: space-between; gap: 12px; }
     .store-heading h2 { margin: 0; font-size: 23px; }
     .store-heading p { margin: 7px 0 0; color: var(--muted); line-height: 1.5; }
@@ -160,12 +174,26 @@
     .store-install-button { width: 100%; min-height: 42px; margin-top: auto; border: 0; border-radius: 5px; padding: 0 14px; color: #111; background: #f0f0f1; font-weight: 750; cursor: pointer; }
     .store-install-button:hover:not(:disabled) { background: white; }
     .store-install-button:disabled { color: #c1c1c5; background: #343438; cursor: default; }
-    .settings-panel { position: fixed; z-index: 9; left: 22px; bottom: 22px; }
-    .settings-panel > summary { min-width: 104px; min-height: 40px; border: 1px solid #48484e; border-radius: 6px; padding: 0 14px; display: flex; align-items: center; justify-content: center; color: #eee; background: #252529; font-weight: 700; list-style: none; cursor: pointer; box-shadow: 0 8px 24px #0007; }
-    .settings-panel > summary::-webkit-details-marker { display: none; }
-    .settings-panel > summary:hover { background: #303034; }
-    .settings-popover { position: absolute; left: 0; bottom: calc(100% + 10px); width: min(292px, calc(100vw - 28px)); padding: 16px; border: 1px solid #44444a; border-radius: 8px; background: #202023; box-shadow: 0 14px 36px #0009; }
-    .settings-popover h2 { margin: 0 0 10px; font-size: 16px; }
+    .settings-dialog { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; border-radius: 0; padding: 0; overflow: auto; background: var(--page-gradient); box-shadow: none; }
+    .settings-dialog::backdrop { background: #101012; }
+    .settings-screen { min-height: 100%; }
+    .settings-screen-header { position: sticky; z-index: 1; top: 0; min-height: 68px; padding: 0 30px; border-bottom: 1px solid #39393e; display: flex; align-items: center; justify-content: space-between; background: #141416ed; backdrop-filter: blur(12px); }
+    .settings-screen-header h1 { margin: 0; font-size: 23px; }
+    .settings-screen-header .dialog-close { width: 38px; height: 38px; border-radius: 5px; }
+    .settings-screen-header .dialog-close:hover { color: white; background: #252529; }
+    .settings-screen-content { width: min(760px, 100%); min-height: calc(100vh - 68px); min-height: calc(100dvh - 68px); margin: 0 auto; padding: 30px 22px 50px; display: flex; flex-direction: column; }
+    .settings-card { padding: 18px 20px; border: 1px solid #39393e; border-radius: 8px; background: #19191c; }
+    .settings-footer { margin-top: auto; padding-top: 18px; display: flex; justify-content: flex-end; }
+    .settings-link { border: 0; padding: 4px 0; color: var(--muted); background: transparent; font-size: 12px; text-decoration: underline; cursor: pointer; }
+    .settings-link:hover { color: var(--text); }
+    .link-drop-dialog { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; border-radius: 0; padding: 0; overflow: auto; background: var(--page-gradient); box-shadow: none; }
+    .link-drop-screen { min-height: 100%; }
+    .link-drop-content { width: min(1000px, 100%); margin: 0 auto; padding: 24px 22px; }
+    .link-drop-toolbar { margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .link-drop-status { min-height: 1.5em; margin: 0; color: var(--muted); font-size: 12px; }
+    .link-drop-back { min-height: 36px; border: 1px solid #48484e; border-radius: 5px; padding: 0 12px; color: #eee; background: #303034; font-size: 12px; font-weight: 650; cursor: pointer; }
+    .link-drop-back:hover { background: #39393e; }
+    .link-drop-text { min-height: 300px; max-height: calc(100vh - 145px); max-height: calc(100dvh - 145px); overflow: auto; margin: 0; padding: 16px; border: 1px solid var(--line); border-radius: 6px; color: var(--text); background: var(--panel); font: 13px/1.6 Consolas, "Courier New", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
     .settings-section { border-top: 1px solid #39393e; }
     .settings-section > summary { min-height: 40px; display: flex; align-items: center; justify-content: space-between; color: #e5e5e7; font-size: 12px; font-weight: 700; list-style: none; cursor: pointer; }
     .settings-section > summary::-webkit-details-marker { display: none; }
@@ -217,6 +245,19 @@
     .master-actions button:hover { background: #39393e; }
     .master-actions .icon { color: var(--blue); }
     .toast { position: fixed; z-index: 10; right: 22px; bottom: 22px; max-width: min(360px, calc(100vw - 40px)); padding: 12px 16px; border: 1px solid #48484e; border-radius: 5px; color: #f4f4f5; background: #29292d; box-shadow: 0 8px 30px #0008; }
+    .loading-screen { position: fixed; z-index: 10000; inset: 0; width: 100vw; height: 100vh; height: 100dvh; padding: 24px; display: grid; place-items: center; color: var(--text); background: var(--page-gradient); opacity: 1; visibility: visible; transition: opacity .25s ease, visibility .25s ease; }
+    .loading-screen.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .loading-content { width: min(420px, 100%); display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .loading-logo { width: 64px; height: 64px; margin-bottom: 16px; border-radius: 3px; }
+    .loading-title { margin: 0; font-size: 25px; font-weight: 800; letter-spacing: -.4px; }
+    .loading-subtitle { margin: 8px 0 22px; color: var(--muted); font-size: 13px; }
+    .loading-progress { width: min(240px, 100%); height: 3px; overflow: hidden; border-radius: 3px; background: var(--panel-raised); }
+    .loading-progress span { width: 38%; height: 100%; border-radius: inherit; display: block; background: var(--blue); animation: loading-progress 1.15s ease-in-out infinite alternate; }
+    .loading-tip { width: 100%; margin-top: 26px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 6px; display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 12px; background: var(--panel); text-align: left; }
+    .loading-tip-label { padding-top: 1px; color: var(--blue); font-size: 10px; font-weight: 750; letter-spacing: .5px; }
+    .loading-tip-text { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+    @keyframes loading-progress { from { transform: translateX(-110%); } to { transform: translateX(275%); } }
+    @media (prefers-reduced-motion: reduce) { .loading-screen { transition: none; } .loading-progress span { animation: none; } }
     .hidden { display: none !important; }
     @media (max-width: 900px) {
       :root { --sidebar-width: 76px; }
@@ -239,7 +280,7 @@
       .quick-cover { width: 29px; height: 36px; }
       .main { padding: 15px 14px 35px 17px; }
       .topbar { gap: 8px; }
-      .search-wrap { width: min(300px, calc(100vw - 125px)); }
+      .search-wrap { flex: 1; min-width: 0; width: auto; }
       .title-row { margin-top: 22px; }
       h1 { font-size: 27px; }
       .tabs { margin-top: 26px; }
@@ -251,12 +292,16 @@
       .store-page { margin-top: 22px; }
       .store-featured { min-height: 300px; }
       .store-feature-slide { padding: 24px; }
-      .store-feature-controls { right: 17px; bottom: 18px; }
+      .store-feature-slide::after { background: linear-gradient(90deg, #10100feF 0%, #10100fc9 58%, #10100f70 100%), linear-gradient(0deg, #10100f55, transparent 45%); }
       .store-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 16px 12px; }
       .store-detail-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 0 18px 18px; }
       .store-install-button { margin-top: 20px; }
       .store-detail-game-list ul { grid-template-columns: minmax(0, 1fr); }
-      .settings-panel { left: 12px; bottom: 12px; }
+      .settings-screen-header { padding-inline: 18px; }
+      .settings-screen-content { padding: 22px 14px 36px; }
+      .settings-card { padding: 14px; }
+      .link-drop-content { padding: 18px 14px; }
+      .link-drop-toolbar { align-items: flex-start; }
       .library-tools { flex-wrap: wrap; }
       .sort-control { font-size: 11px; }
       .sort-control select { max-width: 150px; font-size: 11px; }
@@ -266,9 +311,30 @@
   </style>
 </head>
 <body>
+  <div id="loadingScreen" class="loading-screen" role="status" aria-live="polite">
+    <div class="loading-content">
+      <svg class="loading-logo" viewBox="0 0 100 100" role="img" aria-label="Zap Launcher logo">
+        <defs>
+          <radialGradient id="loadingLogoGlowTop" cx="32%" cy="8%" r="75%"><stop stop-color="#4022a5"/><stop offset=".72" stop-color="#22135f"/><stop offset="1" stop-color="#090910"/></radialGradient>
+          <radialGradient id="loadingLogoGlowBottom" cx="92%" cy="100%" r="78%"><stop stop-color="#45269c"/><stop offset=".66" stop-color="#241462"/><stop offset="1" stop-color="#090910"/></radialGradient>
+          <filter id="loadingLogoGrain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+        </defs>
+        <rect width="100" height="100" fill="#080910"/>
+        <path d="M0 0h86C72 30 55 42 21 54 6 59 0 64 0 68Z" fill="url(#loadingLogoGlowTop)"/>
+        <path d="M100 37v63H12c28-12 44-28 58-43 11-11 20-16 30-20Z" fill="url(#loadingLogoGlowBottom)"/>
+        <rect width="100" height="100" filter="url(#loadingLogoGrain)" opacity=".1"/>
+        <path d="M53 20 25 55h26l-2 27 29-35H52Z" fill="none" stroke="#f2f0ff" stroke-width="2.4" stroke-linejoin="miter"/>
+      </svg>
+      <h1 class="loading-title">Zap Launcher</h1>
+      <p class="loading-subtitle">Getting your games ready</p>
+      <div class="loading-progress" aria-hidden="true"><span></span></div>
+      <div class="loading-tip"><span class="loading-tip-label">TIP</span><p id="loadingTip" class="loading-tip-text"></p></div>
+    </div>
+  </div>
   <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
     <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 5h3v14H4zM10 5h3v14h-3zM16 5h4v14h-4z"/></symbol>
     <symbol id="i-store" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-computer" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
     <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 9a7 7 0 0 1 11.6-2L20 12M4 12l2.3 5a7 7 0 0 0 11.6-2"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
@@ -295,17 +361,33 @@
     </div>
     <nav class="side-nav" aria-label="Main navigation">
       <button class="nav-button" type="button" data-nav="Store" aria-current="false"><svg class="icon"><use href="#i-store"/></svg>Store</button>
+      <button class="nav-button" type="button" data-nav="Gust Proxy" aria-current="false"><svg class="icon"><use href="#i-computer"/></svg>Gust Proxy</button>
       <button class="nav-button active" type="button" data-nav="Library" aria-current="page"><svg class="icon"><use href="#i-library"/></svg>Library</button>
     </nav>
     <div class="side-caption">Quick Launch</div>
     <div id="quickList" class="quick-list"></div>
-    <div class="sidebar-bottom"><span class="status-dot"></span></div>
   </aside>
 
   <main class="main">
     <div class="topbar">
       <button id="backButton" class="back-button" type="button" aria-label="Go back" title="Go back">‹</button>
       <label class="search-wrap"><svg class="icon" width="15" height="15"><use href="#i-search"/></svg><input id="topSearch" type="search" placeholder="Search library" autocomplete="off" aria-label="Search library"></label>
+      <details id="profileMenu" class="profile-menu topbar-profile">
+        <summary aria-label="Open profile menu" title="Profile">
+          <span class="profile-avatar"><img id="profileAvatar" class="profile-avatar-image hidden" alt=""><span id="profileInitials" aria-hidden="true">G</span></span>
+        </summary>
+        <div class="profile-popover" aria-label="Profile menu">
+          <h2>Profile</h2>
+          <div class="profile-fields">
+            <label class="profile-field">Username<input id="profileUsernameInput" type="text" maxlength="32" autocomplete="nickname" placeholder="Your name"></label>
+            <label class="profile-field">Image URL<input id="profileImageUrlInput" type="url" autocomplete="url" placeholder="https://example.com/avatar.png"></label>
+          </div>
+          <div class="profile-actions">
+            <button id="saveProfileButton" class="profile-action primary" type="button">Save profile</button>
+            <button id="openSettingsButton" class="profile-action" type="button">Settings</button>
+          </div>
+        </div>
+      </details>
     </div>
     <section id="libraryPage" aria-label="Games library">
     <div class="title-row"><h1>Library</h1><button id="refreshButton" class="icon-button refresh" type="button" aria-label="Refresh library" title="Refresh library"><svg class="icon"><use href="#i-refresh"/></svg></button></div>
@@ -354,25 +436,10 @@
 
     <section id="storePage" class="store-page hidden" aria-label="Free game store">
       <div class="store-featured" aria-label="Featured games">
-        <!-- Edit these feature slides directly in HTML: update the text and --feature-bg, or duplicate a slide and its dot. -->
-        <article class="store-feature-slide active" data-feature-slide style="--feature-bg: radial-gradient(ellipse at 75% 25%, #d17e36 0, transparent 38%), linear-gradient(120deg, #38231d, #623c30 56%, #16202d)">
-          <div class="store-feature-copy"><span class="store-feature-kicker">New · Free bundle</span><h2>All 14 Papa's games</h2><p>Get the complete Papa's games collection together in one free bundle.</p><button class="store-feature-action" type="button" data-feature-action="papa-bundle">View bundle</button></div>
+        <article class="store-feature-slide active" data-feature-slide style="--feature-bg: radial-gradient(ellipse at 78% 28%, #c9943e 0, transparent 40%), linear-gradient(120deg, #201b14, #514022 58%, #17191c)">
+          <img class="store-feature-image" src="https://cdn.corenexis.com/f/3f7I1xhQ.webp" alt="">
+          <div class="store-feature-copy"><span class="store-feature-kicker">Featured · Modded edition</span><h2>Retro Bowl Cracked</h2><p>Take the field with unlimited credits and a squad of 10 five-star players.</p><button class="store-feature-action" type="button" data-feature-action="retro-bowl">View game</button></div>
         </article>
-        <article class="store-feature-slide" data-feature-slide style="--feature-bg: radial-gradient(ellipse at 75% 25%, #2d83a7 0, transparent 38%), linear-gradient(120deg, #122b44, #40245d 56%, #16202d)">
-          <div class="store-feature-copy"><span class="store-feature-kicker">Free games</span><h2>Find your next favorite</h2><p>Browse the store catalog for free games and add them to your library in one click.</p><button class="store-feature-action" type="button" data-feature-action>Browse games</button></div>
-        </article>
-        <article class="store-feature-slide" data-feature-slide style="--feature-bg: radial-gradient(ellipse at 78% 28%, #d17e36 0, transparent 35%), linear-gradient(120deg, #38231d, #623c30 55%, #1a1b26)">
-          <div class="store-feature-copy"><span class="store-feature-kicker">Pick up and play</span><h2>More games, your way</h2><p>New store listings are easy to add: put a game in the games folder, then add its details to the store catalog.</p><button class="store-feature-action" type="button" data-feature-action>See the catalog</button></div>
-        </article>
-        <article class="store-feature-slide" data-feature-slide style="--feature-bg: radial-gradient(ellipse at 78% 25%, #358f74 0, transparent 37%), linear-gradient(120deg, #142d2b, #214b49 52%, #18212c)">
-          <div class="store-feature-copy"><span class="store-feature-kicker">Always free</span><h2>Your next game is waiting</h2><p>Store games are local HTML games included with this launcher. Add a listing to make it show up in your library.</p><button class="store-feature-action" type="button" data-feature-action>Explore free games</button></div>
-        </article>
-        <div class="store-feature-controls" aria-label="Featured slide controls">
-          <button class="store-feature-dot active" type="button" data-feature-dot aria-label="Show featured slide 1" aria-pressed="true"></button>
-          <button class="store-feature-dot" type="button" data-feature-dot aria-label="Show featured slide 2" aria-pressed="false"></button>
-          <button class="store-feature-dot" type="button" data-feature-dot aria-label="Show featured slide 3" aria-pressed="false"></button>
-          <button class="store-feature-dot" type="button" data-feature-dot aria-label="Show featured slide 4" aria-pressed="false"></button>
-        </div>
       </div>
       <div class="store-heading">
         <div><h2>Free games</h2><p id="storeDescription">Add games from the catalog to your library.</p></div>
@@ -431,30 +498,63 @@
       </div>
     </div>
   </dialog>
-  <details id="settingsPanel" class="settings-panel">
-    <summary aria-label="Open settings panel">Settings</summary>
-    <div class="settings-popover" aria-label="Settings">
-      <h2>Settings</h2>
-      <div class="settings-version"><span>Version</span><strong>2.2.1</strong></div>
-      <details class="settings-section">
-        <summary>Themes</summary>
-        <div class="settings-section-content">
-          <div id="settingsThemeOptions" class="settings-theme-options"></div>
+  <dialog id="settingsDialog" class="settings-dialog" aria-labelledby="settingsTitle">
+    <div class="settings-screen">
+      <header class="settings-screen-header">
+        <h1 id="settingsTitle">Settings</h1>
+        <button id="closeSettingsButton" class="dialog-close" type="button" aria-label="Close settings">×</button>
+      </header>
+      <div class="settings-screen-content">
+        <div class="settings-card">
+          <div class="settings-version"><span>Version</span><strong>2.2.1</strong></div>
+          <details class="settings-section">
+            <summary>Themes</summary>
+            <div class="settings-section-content">
+              <div id="settingsThemeOptions" class="settings-theme-options"></div>
+            </div>
+          </details>
+          <details class="settings-section">
+            <summary>Update Log</summary>
+            <div class="settings-section-content">
+              <ol class="settings-update-log">
+                <li>
+                  <strong>Version 3.0.0</strong>
+                  <p>Official Auto Updater</p>
+                </li>
+                <li>
+                  <strong>Version 2.0.0</strong>
+                  <p>Added custom gradient themes and an in-settings update log. (Added all 14 Papa games.) New store menu shop menu!</p>
+                </li>
+                  <strong>Support Link:</strong>
+                  <p>https://forms.gle/NVBog6FhgLMCf85M9</p>
+                </li>
+                 </li>
+                  <strong>Google Drive:</strong>
+                  <p>https://drive.google.com/drive/folders/1FtEWPNBX9BALT2hqvarfM1W_acFrj56M?usp=sharing</p>
+                </li>
+              </ol>
+            </div>
+          </details>
         </div>
-      </details>
-      <details class="settings-section">
-        <summary>Update Log</summary>
-        <div class="settings-section-content">
-          <ol class="settings-update-log">
-            <li>
-              <strong>Version 2.0.0</strong>
-              <p>Added custom gradient themes and an in-settings update log. (Added all 14 Papa games.) New store menu shop menu!</p>
-            </li>
-          </ol>
-        </div>
-      </details>
+        <div class="settings-footer"><a id="openLinkDropLink" class="settings-link" href="#link-drop">Link Drop</a></div>
+      </div>
     </div>
-  </details>
+  </dialog>
+  <dialog id="linkDropDialog" class="link-drop-dialog" aria-labelledby="linkDropTitle">
+    <div class="link-drop-screen">
+      <header class="settings-screen-header">
+        <h1 id="linkDropTitle">Link Drop</h1>
+        <button id="closeLinkDropButton" class="link-drop-back" type="button">Back to settings</button>
+      </header>
+      <div class="link-drop-content">
+        <div class="link-drop-toolbar">
+          <p id="linkDropStatus" class="link-drop-status" role="status" aria-live="polite">Ready to load Link Drop.</p>
+          <button id="refreshLinkDropButton" class="store-load-button" type="button">Refresh</button>
+        </div>
+        <pre id="linkDropText" class="link-drop-text"></pre>
+      </div>
+    </div>
+  </dialog>
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <script>
@@ -462,8 +562,23 @@
       const STORAGE_KEY = "arcade-library-games-v1";
       const MASTER_STORAGE_KEY = "arcade-library-master-v1";
       const THEME_STORAGE_KEY = "arcade-library-theme-v1";
+      const PROFILE_STORAGE_KEY = "arcade-library-profile-v1";
+      const DEFAULT_PROFILE_IMAGE_URL = "https://cdn.corenexis.com/f/JkVntfcM.jpg";
+      // Add or edit startup tips in this list.
+      const LOADING_TIPS = [
+        "Use Search to quickly find a game in your library.",
+        "Set your username and avatar from the profile menu.",
+        "Browse the Store to discover more games.",
+        "Choose a color theme from Profile > Settings.",
+        "Use the library filters to narrow down your games."
+      ];
+      const LOADING_SCREEN_DURATION_MS = 5000;
+      const LOADING_SCREEN_FADE_DURATION_MS = 250;
+      const startupStartedAt = performance.now();
       const GAME_CDN_BASE_URL = "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/";
+      const GUST_PROXY_URL = "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/GUST.html";
       const STORE_V2_CDN_URL = "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/store-v2.json";
+      const LINK_DROP_CDN_URL = "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/link-drop.txt";
       const themes = {
         midnight: { label: "Midnight", gradient: "linear-gradient(145deg, #101012, #111114)" },
         ocean: { label: "Ocean", gradient: "linear-gradient(135deg, #101a25, #122d38, #192a3b)" },
@@ -501,6 +616,8 @@
         addedAt: 1
       }];
       const elements = {
+        loadingScreen: document.querySelector("#loadingScreen"),
+        loadingTip: document.querySelector("#loadingTip"),
         container: document.querySelector("#gameContainer"),
         libraryPage: document.querySelector("#libraryPage"),
         storePage: document.querySelector("#storePage"),
@@ -528,14 +645,30 @@
         quickList: document.querySelector("#quickList"),
         dialog: document.querySelector("#addDialog"),
         masterDialog: document.querySelector("#masterDialog"),
+        profileMenu: document.querySelector("#profileMenu"),
+        profileTrigger: document.querySelector("#profileMenu > summary"),
+        profileAvatar: document.querySelector("#profileAvatar"),
+        profileInitials: document.querySelector("#profileInitials"),
+        profileUsernameInput: document.querySelector("#profileUsernameInput"),
+        profileImageUrlInput: document.querySelector("#profileImageUrlInput"),
+        settingsDialog: document.querySelector("#settingsDialog"),
         settingsThemeOptions: document.querySelector("#settingsThemeOptions"),
+        linkDropDialog: document.querySelector("#linkDropDialog"),
+        linkDropStatus: document.querySelector("#linkDropStatus"),
+        linkDropText: document.querySelector("#linkDropText"),
+        refreshLinkDropButton: document.querySelector("#refreshLinkDropButton"),
         gamesFolderInput: document.querySelector("#gamesFolderInput"),
         masterCatalogInput: document.querySelector("#masterCatalogInput"),
         form: document.querySelector("#addForm"),
         toast: document.querySelector("#toast"),
         filters: document.querySelector("#filters")
       };
+      elements.loadingTip.textContent = LOADING_TIPS[Math.floor(Math.random() * LOADING_TIPS.length)];
       let games = loadGames();
+      let profile = loadProfile();
+      let linkDropRefreshTimer = null;
+      let linkDropRequestInProgress = false;
+      let linkDropHasLoaded = false;
       let storeGames = [];
       let storeCatalogNotice = "";
       let masterGames = loadMasterGames();
@@ -606,6 +739,28 @@
         const url = new URL(value, document.baseURI);
         url.searchParams.set("_zapcb", `${Date.now()}-${Math.random().toString(36).slice(2)}`);
         return url.href;
+      }
+
+      async function loadLinkDrop() {
+        if (linkDropRequestInProgress) return;
+        linkDropRequestInProgress = true;
+        elements.refreshLinkDropButton.disabled = true;
+        elements.linkDropStatus.textContent = "Checking for the latest links...";
+        try {
+          const response = await fetch(cacheBustedURL(LINK_DROP_CDN_URL), { cache: "no-store" });
+          if (!response.ok) throw new Error(`Request failed with status ${response.status}.`);
+          const content = await response.text();
+          elements.linkDropText.textContent = content || "No links have been posted.";
+          elements.linkDropStatus.textContent = `Updated ${new Date().toLocaleTimeString()}.`;
+          linkDropHasLoaded = true;
+        } catch (error) {
+          console.error("Could not load Link Drop", error);
+          elements.linkDropStatus.textContent = `Refresh failed: ${error.message}`;
+          if (!linkDropHasLoaded) elements.linkDropText.textContent = "Link Drop could not be loaded. Check your connection and try again.";
+        } finally {
+          linkDropRequestInProgress = false;
+          elements.refreshLinkDropButton.disabled = false;
+        }
       }
 
       function mergeCatalogEntries(entries) {
@@ -829,6 +984,87 @@
         elements.toast.classList.remove("hidden");
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => elements.toast.classList.add("hidden"), 2800);
+      }
+
+      function normalizeProfileImageUrl(value) {
+        const imageUrl = String(value || "").trim();
+        if (!imageUrl) return "";
+        let url;
+        try {
+          url = new URL(imageUrl);
+        } catch {
+          throw new Error("Enter a valid HTTP or HTTPS image URL.");
+        }
+        if (url.protocol !== "http:" && url.protocol !== "https:") {
+          throw new Error("Enter a valid HTTP or HTTPS image URL.");
+        }
+        return url.href;
+      }
+
+      function loadProfile() {
+        try {
+          const saved = localStorage.getItem(PROFILE_STORAGE_KEY);
+          if (saved === null) return { username: "Guest", imageUrl: DEFAULT_PROFILE_IMAGE_URL };
+          const parsed = JSON.parse(saved);
+          if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+            throw new Error("Saved profile data is invalid.");
+          }
+          let imageUrl = DEFAULT_PROFILE_IMAGE_URL;
+          if (typeof parsed.imageUrl === "string" && parsed.imageUrl.trim()) {
+            try {
+              imageUrl = normalizeProfileImageUrl(parsed.imageUrl);
+            } catch (error) {
+              console.warn("Ignoring invalid saved profile image URL", error);
+            }
+          }
+          const username = typeof parsed.username === "string" ? parsed.username.trim().slice(0, 32) : "";
+          return { username: username || "Guest", imageUrl };
+        } catch (error) {
+          console.warn("Could not load saved profile", error);
+          return { username: "Guest", imageUrl: DEFAULT_PROFILE_IMAGE_URL };
+        }
+      }
+
+      function renderProfile() {
+        elements.profileTrigger.title = `Profile: ${profile.username}`;
+        elements.profileTrigger.setAttribute("aria-label", `Open profile menu for ${profile.username}`);
+        elements.profileUsernameInput.value = profile.username;
+        elements.profileImageUrlInput.value = profile.imageUrl;
+        elements.profileInitials.textContent = profile.username.charAt(0).toUpperCase() || "G";
+        elements.profileAvatar.classList.toggle("hidden", !profile.imageUrl);
+        elements.profileInitials.classList.toggle("hidden", Boolean(profile.imageUrl));
+        elements.profileAvatar.onerror = () => {
+          elements.profileAvatar.classList.add("hidden");
+          elements.profileInitials.classList.remove("hidden");
+        };
+        if (profile.imageUrl) elements.profileAvatar.src = profile.imageUrl;
+        else elements.profileAvatar.removeAttribute("src");
+      }
+
+      function saveProfile() {
+        const username = elements.profileUsernameInput.value.trim();
+        if (!username) {
+          showToast("Enter a username for your profile.");
+          return;
+        }
+        let imageUrl;
+        try {
+          imageUrl = normalizeProfileImageUrl(elements.profileImageUrlInput.value) || DEFAULT_PROFILE_IMAGE_URL;
+        } catch (error) {
+          showToast(error.message);
+          return;
+        }
+        const nextProfile = { username: username.slice(0, 32), imageUrl };
+        try {
+          localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(nextProfile));
+        } catch (error) {
+          console.warn("Could not save profile", error);
+          showToast("Your browser could not save the profile.");
+          return;
+        }
+        profile = nextProfile;
+        renderProfile();
+        showToast("Profile saved.");
       }
 
       function savedTheme() {
@@ -1080,6 +1316,28 @@
       elements.masterDialog.addEventListener("click", event => { if (event.target === elements.masterDialog) elements.masterDialog.close(); });
       document.querySelector(".store-detail-close").addEventListener("click", () => elements.storeDetailsDialog.close());
       elements.storeDetailsDialog.addEventListener("click", event => { if (event.target === elements.storeDetailsDialog) elements.storeDetailsDialog.close(); });
+      document.querySelector("#saveProfileButton").addEventListener("click", saveProfile);
+      document.querySelector("#openSettingsButton").addEventListener("click", () => {
+        elements.profileMenu.open = false;
+        elements.settingsDialog.showModal();
+      });
+      document.querySelector("#closeSettingsButton").addEventListener("click", () => elements.settingsDialog.close());
+      document.querySelector("#openLinkDropLink").addEventListener("click", event => {
+        event.preventDefault();
+        elements.settingsDialog.close();
+        elements.linkDropDialog.showModal();
+        loadLinkDrop();
+        linkDropRefreshTimer = window.setInterval(loadLinkDrop, 30000);
+      });
+      document.querySelector("#closeLinkDropButton").addEventListener("click", () => elements.linkDropDialog.close());
+      elements.refreshLinkDropButton.addEventListener("click", loadLinkDrop);
+      elements.linkDropDialog.addEventListener("close", () => {
+        if (linkDropRefreshTimer !== null) {
+          window.clearInterval(linkDropRefreshTimer);
+          linkDropRefreshTimer = null;
+        }
+        if (!elements.settingsDialog.open) elements.settingsDialog.showModal();
+      });
       elements.settingsThemeOptions.addEventListener("click", event => {
         const button = event.target.closest("[data-theme]");
         if (button) setTheme(button.dataset.theme);
@@ -1194,29 +1452,25 @@
           openStoreDetails(papaBundle, -1, true);
           return;
         }
+        if (button.dataset.featureAction === "retro-bowl") {
+          const index = storeGames.findIndex(game => game.title.toLocaleLowerCase() === "retro bowl cracked");
+          if (index >= 0) {
+            openStoreDetails(storeGames[index], index);
+            return;
+          }
+        }
         elements.storeGrid.scrollIntoView({ behavior: "smooth", block: "start" });
       }));
-      const featureSlides = Array.from(document.querySelectorAll("[data-feature-slide]"));
-      const featureDots = Array.from(document.querySelectorAll("[data-feature-dot]"));
-      let activeFeatureSlide = 0;
-      function setFeatureSlide(index) {
-        activeFeatureSlide = index;
-        featureSlides.forEach((slide, slideIndex) => slide.classList.toggle("active", slideIndex === index));
-        featureDots.forEach((dot, dotIndex) => {
-          const selected = dotIndex === index;
-          dot.classList.toggle("active", selected);
-          dot.setAttribute("aria-pressed", String(selected));
-        });
-      }
-      featureDots.forEach((dot, index) => dot.addEventListener("click", () => setFeatureSlide(index)));
-      if (featureSlides.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        setInterval(() => setFeatureSlide((activeFeatureSlide + 1) % featureSlides.length), 6500);
-      }
       document.addEventListener("click", event => {
         if (openMenuId && !event.target.closest(".card-menu-wrap")) { openMenuId = null; render(); }
+        if (elements.profileMenu.open && !elements.profileMenu.contains(event.target)) elements.profileMenu.open = false;
       });
 
       function switchPage(page) {
+        if (page === "Gust Proxy") {
+          window.location.href = `player.html?v=${Date.now()}&game=${encodeURIComponent(GUST_PROXY_URL)}`;
+          return;
+        }
         const showStore = page === "Store";
         elements.libraryPage.classList.toggle("hidden", showStore);
         elements.storePage.classList.toggle("hidden", !showStore);
@@ -1255,10 +1509,16 @@
         }
       }
 
+      renderProfile();
       setTheme(savedTheme(), false);
       render();
       loadBundledCatalog();
       loadStoreCatalog();
+      const loadingScreenDelay = Math.max(0, LOADING_SCREEN_DURATION_MS - LOADING_SCREEN_FADE_DURATION_MS - (performance.now() - startupStartedAt));
+      window.setTimeout(() => {
+        elements.loadingScreen.classList.add("is-hidden");
+        elements.loadingScreen.setAttribute("aria-hidden", "true");
+      }, loadingScreenDelay);
     })();
   </script>
 </body>

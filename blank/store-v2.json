@@ -3,8 +3,26 @@
     "games":  [
                   {
                       "title":  "Test",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/test_game.html",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clblockblast.html ",
                       "cover":  "https://img.freepik.com/premium-vector/modern-design-icon-test_362714-3282.jpg?w=2000",
+                      "genre":  "Arcade"
+                  },
+                   {
+                      "title":  "Cookie Clicker",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clcookieclicker.html  ",
+                      "cover":  "https://cdn.corenexis.com/f/MASYB7CC.webp",
+                      "genre":  "Arcade"
+                  },
+                {
+                      "title":  "Doodle Jump",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cldoodlejump.html",
+                      "cover":  "https://cdn.corenexis.com/f/ycScIDta.webp",
+                      "genre":  "Arcade"
+                  },
+                {
+                      "title":  "Beam Rider",
+                      "launch": "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clbeamrider.html",
+                      "cover":  "https://cdn.corenexis.com/f/vqNcJ14P.jpg",
                       "genre":  "Arcade"
                   },
                   {
@@ -12,6 +30,12 @@
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/wordle.html",
                       "cover":  "https://cdn.corenexis.com/f/DVhhnLV6.avif",
                       "genre":  "Arcade"
+                  },
+                {
+                      "title":  "VollyRandom",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/offline/volleyrandom.html",
+                      "cover":  "https://cdn.corenexis.com/f/P7zb5Pkp.png",
+                      "genre":  "Sports"
                   },
                   {
                       "title":  "Block Breaker",
@@ -39,7 +63,7 @@
                   },
                   {
                       "title":  "Drive Mad",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/cldrivemad.html",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cldrivemad.html",
                       "cover":  "https://cdn.corenexis.com/f/owJweHVw.webp",
                       "genre":  "Arcade"
                   },
@@ -141,7 +165,7 @@
                   },
                   {
                       "title":  "8 Ball",
-                      "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/eight_ball.html",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/offline/8ballclassic.html",
                       "cover":  "https://cdn.corenexis.com/f/QS0MOGRb.webp",
                       "genre":  "Arcade"
                   },
@@ -181,10 +205,46 @@
                       "cover":  "https://cdn.corenexis.com/f/IhIYtjpS.webp",
                       "genre":  "Arcade"
                   },
+                   {
+                      "title":  "Bitlife",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clbitlife.html",
+                      "cover":  "https://cdn.corenexis.com/f/IMWeQDSq.avif",
+                      "genre":  "Simulator"
+                  },
+                 {
+                      "title":  "Eggy Car",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/offline/eggycar.html",
+                      "cover":  "https://cdn.corenexis.com/f/yyUPM4Kg.webp",
+                      "genre":  "Simulator"
+                  },
                   {
                       "title":  "Cut the Rope",
                       "launch":  "https://cdn.jsdelivr.net/gh/adroficontact-oss/Zap-Launcher@main/blank/games/CTR.html",
                       "cover":  "https://cdn.corenexis.com/f/oAApVl4U.jpg",
+                      "genre":  "Arcade"
+                  },
+                {
+                      "title":  "Geometry Dash",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/offline/geometrydash.html",
+                      "cover":  "https://cdn.corenexis.com/f/kd6WtHHU.webp",
+                      "genre":  "Arcade"
+                  },
+                {
+                      "title":  "Dunk Shot",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/cldunkshot.html",
+                      "cover":  "https://cdn.corenexis.com/f/W8ILovB1.png",
+                      "genre":  "Arcade"
+                  },
+                 {
+                      "title":  "Capybara Clicker",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/offline/capybaraclicker.html",
+                      "cover":  "https://cdn.corenexis.com/f/6wBt3dy7.webp",
+                      "genre":  "Arcade"
+                  },
+                  {
+                      "title":  "Checkers",
+                      "launch":  "https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile@main/UGS-Files/clcheckers.html",
+                      "cover":  "https://cdn.corenexis.com/f/RYjzCRcO.avif",
                       "genre":  "Arcade"
                   }
               ]
